@@ -1,0 +1,71 @@
+body{
+    padding:0;
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.header {
+    display: flex;
+    height: 80px;
+    background-color: #1f2937;
+    align-items: center;
+    flex:1;
+}
+.header .hdr-link, .hdr-link-two, .hdr-link-three {
+    color:#F9FAF8;
+    margin: 30px 20px;
+    font-size: 24px;
+    cursor: pointer;
+    align-items: center;
+}
+.header .header-logo {
+    color: #F9FAF8;
+    font-size: 48px;
+    margin-left: 20px;
+    margin-right: auto;
+}
+
+.hero {
+    display:flex;
+    height:500px;
+    background-color:#1f2937;
+    align-items: center;
+}
+.hero .text {
+height:500px;
+width: 600px;
+display:flex;
+flex-direction:column;
+margin-left: 90px;
+justify-content: center;
+}
+.hero .text .main-text{
+    font-size: 48px;
+    color:#F9FAF8;
+    font-weight: 900;
+}
+.hero .text .sec-text{
+    font-size: 18px;
+    color:#F9FAF8;
+    font-weight: 100;
+}
+
+.sign-up {
+    color: #1F2937;
+    background-color: #3882F6;
+    font-weight: 700;
+    border-radius: 15px;
+    font-size: 36px;
+    width: 200px;
+    height: 50px;
+    margin-top: 50px;
+    border:none;
+}
+.hero .image {
+    height: 300px;
+    display:flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-left:auto;
+    margin-right:90px;
+}
